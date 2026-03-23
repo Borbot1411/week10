@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">week10</string>
+    <string name="movie_poster">Movie poster</string>
+    <string name="movie_title_placeholder">Movie Title</string>
+    <string name="movie_year_placeholder">Year: 2000</string>
+    <string name="movie_genre_placeholder">Genre: Drama</string>
+</resources>
